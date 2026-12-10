@@ -26,8 +26,8 @@
     <SymbolPackageFormat>snupkg</SymbolPackageFormat>
     <AssemblyName>Microsoft.VisualBasic.Drawing.DirectX</AssemblyName>
     <GenerateDocumentationFile>True</GenerateDocumentationFile>
-    <Version>10.8.9818.14504</Version>
-    <AssemblyVersion>1.0.9818.14504</AssemblyVersion>
+    <Version>10.8.9840.27444</Version>
+    <AssemblyVersion>1.0.9840.27444</AssemblyVersion>
     <OptionStrict>Off</OptionStrict>
   </PropertyGroup>
 
